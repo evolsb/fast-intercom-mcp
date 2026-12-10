@@ -1,1 +1,1 @@
-/Users/chris-home/Developer/fast-intercom-mcp/CLAUDE.md
+AGENTS.md
